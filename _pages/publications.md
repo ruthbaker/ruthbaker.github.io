@@ -34,7 +34,7 @@ title: "Publications"
 222.    M. J. Simpson and R. E. Baker (2026). Parameter identifiability, parameter estimation and model prediction for differential equation models. SIAM Rev. 68(1). [arXiv](https://arxiv.org/abs/2405.08177) [DOI](https://doi.org/10.1137/24M1667968)
 221.    S. W. S. Johnson, P. M. Kulesa, R. E. Baker and P. K. Maini (2026). Mathematical modelling predicts novel mechanisms of stream confinement from Trail/Colec12/Dan in the collective migration of cranial neural crest cells. Dev. Dyn. 255(1):43-65. [bioRxiv](https://doi.org/10.1101/2025.02.20.639239) [DOI]( https://doi.org/10.1002/dvdy.70072)
 220.    J. C. Kasemeier-Kulesa, S. Martina-Perez, R. E. Baker and P. M. Kulesa (2026). Identification of neural crest and neural crest-derived cancer cell invasion and migration genes using high-throughput screening and deep attention networks. Dev. Dyn. 255(1): 25-42. [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.03.07.583913v1) [DOI](https://doi.org/10.1002/dvdy.70059)
-219.    R. E. Baker, R. M. Crossley, C. Falco and S. F. Martina-Perez (2025). Modelling collective cell migration in a data-rich age: challenges and opportunities for data-driven modelling. Cell Migration --  Cold Spring Harbor Laboratory Perspectives in Biology. [arXiv](https://arxiv.org/abs/2504.19974)
+219.    R. E. Baker, R. M. Crossley, C. Falco and S. F. Martina-Perez (2025). Modelling collective cell migration in a data-rich age: challenges and opportunities for data-driven modelling. Cell Migration --  Cold Spring Harbor Laboratory Perspectives in Biology. [arXiv](https://arxiv.org/abs/2504.19974) [DOI](doi: 10.1101/cshperspect.a041757)
 {:start="234"}
 {:reversed="reversed"}
 
