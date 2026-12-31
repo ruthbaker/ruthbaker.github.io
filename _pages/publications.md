@@ -9,15 +9,19 @@ title: "Publications"
 *   J. J. Pollaco, T. Haygarth, A. Courier, C. Lesterlin, D. J. Sherratt, R. E. Baker, P. K. Maini and S. Uphoff. RecA structure kinetics determine SOS dynamics and predict spontaneous cell death. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.10.19.760072v1)
 *   T. E. Loman, Y. Salmaniw, A. L. Villares, J. A. Carrillo and R. E. Baker. Learning functional components of PDEs from data using neural networks. [arXiv](https://arxiv.org/abs/2602.13174)
 *   Y. S. Foo, T. E. Loman, A. P. Browning, I Siekmann, R. E. Baker and J. A. Flegg. Reliable model selection in the presence of parameter non-identifiability. [arXiv](https://arxiv.org/abs/2605.19807)
-*   M. J. Simpson, J. S. Bennett, A. Johnston and R. E. Baker. Penalized likelihood parameter estimation for differential equation models: a computational tutorial. [arXiv](https://arxiv.org/abs/2602.04891)
 *   S. W. S. Johnson, R. E. Baker and P. K. Maini. The spontaneous emergence of leaders and followers in a mathematical model of cranial neural crest cell migration. [arXiv](https://arxiv.org/abs/2601.00374)
 *   A. P. Browning, M. J. Chappell, H. Rahkooy, T. E. Loman and R. E. Baker. Exact identifiability analysis for a class of partially observed near-linear stochastic differential equation models. [arXiv](https://arxiv.org/abs/2503.19241)
-*   A. Chakraborty, T. N. Phillips, N. Christodoulou, P. A. Skourides, P. K. Maini, R. E. Baker and K. Kaouri. A new mechanochemical vertex model with Ca2+ signalling, for apical constriction in neural tube closure. [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.12.31.630855v1.abstract)
+<!--*   A. Chakraborty, T. N. Phillips, N. Christodoulou, P. A. Skourides, P. K. Maini, R. E. Baker and K. Kaouri. A new mechanochemical vertex model with Ca2+ signalling, for apical constriction in neural tube closure. [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.12.31.630855v1.abstract)
 *   J. G. Borgqvist, A. P. Browning, F. Ohlsson and R. E. Baker. Framing global structural identifiability in terms of parameter symmetries. [arXiv](https://arxiv.org/abs/2410.03757)
 *   J. G. Borgqvist, A. P. Browning, F. Ohlsson and R. E. Baker. Framing local structural identifiability and observability in terms of parameter-state symmetries. [arXiv](https://arxiv.org/abs/2603.11387)
 *   J. G. Borgqvist, F. Ohlsson, X. Zhou and R. E. Baker. Construction of integrable generalised travelling wave models and analytical solutions using Lie symmetries. [arXiv](https://arxiv.org/pdf/2310.08296)
-<!-- *   I. B. Breinyn, S. Martina-Perez, R. E. Baker and D. J. Cohen. Cellular cruise control: energy expenditure as a regulator of collective migration in epithelia. [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.05.21.595054v1) -->
+*   I. B. Breinyn, S. Martina-Perez, R. E. Baker and D. J. Cohen. Cellular cruise control: energy expenditure as a regulator of collective migration in epithelia. [bioRxiv](https://www.biorxiv.org/content/10.1101/2024.05.21.595054v1) -->
 <!-- *   A. Forrow and R. E. Baker. Measuring the accuracy of likelihood-free inference. [arXiv](https://arxiv.org/abs/2112.08096) -->
+
+**2027**
+235.  M. J. Simpson, J. S. Bennett and R. E. Baker. Penalized likelihood parameter estimation for differential equation models: a computational tutorial. To appear in SIAM Rev. [arXiv](https://arxiv.org/abs/2602.04891)
+{:start="235"}
+{:reversed="reversed"}
 
 **2026**
 234.    C. L. Stewart, Y. Yin, P. R. Riley, S. L. Water and R. E. Baker. Organ-specific fibroblast dynamics revealed via an integrated experimental-computational framework. To appear in iScience. [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.06.05.730427v1)
